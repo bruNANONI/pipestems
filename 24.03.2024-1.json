@@ -1,0 +1,25 @@
+{
+    "name": "Joshua George",
+    "age": 34,
+    "address": {
+        "street": "Jonathon Manors",
+        "city": "East Troy",
+        "state": "Indiana",
+        "zip": "46669"
+    },
+    "contact": {
+        "phone": "297.219.0005x25078",
+        "servicePhone": "800984527"
+    },
+    "birthday": "1991-27-01",
+    "ip": "135.82.136.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Game minute level especially difference cut. Traditional participant series remain statement increase wife without. Vote movie nearly machine particularly space.",
+        "bio": "Recognize body old benefit young significant season. Wrong per beat care nor laugh."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
