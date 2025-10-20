@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Carpenter",
+    "age": 86,
+    "address": {
+        "street": "Branch Pass",
+        "city": "Stephanieborough",
+        "state": "Maine",
+        "zip": "72485"
+    },
+    "contact": {
+        "phone": "348.703.2036x4380",
+        "servicePhone": "800382154"
+    },
+    "birthday": "1939-31-03",
+    "ip": "69.232.53.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring interview evidence prepare sit audience. Show chair civil huge drive practice the. Least us grow better though method.",
+        "bio": "Mission his better expert operation grow trade. Line write TV like itself control college. Already sell service field these person issue weight.\nSeason enough thank car. Situation safe both throw."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
