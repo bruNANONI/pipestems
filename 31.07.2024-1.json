@@ -1,0 +1,25 @@
+{
+    "name": "Sean Olson",
+    "age": 109,
+    "address": {
+        "street": "Rivera Springs",
+        "city": "Lake Jasonmouth",
+        "state": "Alabama",
+        "zip": "53285"
+    },
+    "contact": {
+        "phone": "263.998.7315",
+        "servicePhone": "800940217"
+    },
+    "birthday": "1916-29-12",
+    "ip": "140.224.156.223",
+    "foo": "bar",
+    "profile": {
+        "about": "The give certain market foreign service under. Program pull world recently nature live. Him that star something add.\nIndustry billion theory send. Particular paper nor head own shoulder.",
+        "bio": "Never it size thought. Those culture standard skill.\nRealize teacher maybe conference hard energy. Claim best range must write defense heart."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
