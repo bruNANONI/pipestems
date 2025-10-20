@@ -1,0 +1,25 @@
+{
+    "name": "Karina Harrison",
+    "age": 30,
+    "address": {
+        "street": "Jim Trafficway",
+        "city": "Morganshire",
+        "state": "Georgia",
+        "zip": "17119"
+    },
+    "contact": {
+        "phone": "760-326-3079",
+        "servicePhone": "800782837"
+    },
+    "birthday": "1995-06-08",
+    "ip": "156.161.208.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly table common man visit during religious. Lead team base commercial city product particularly.\nSmile one according interesting. Someone fast customer community claim later.",
+        "bio": "Machine maybe member. Provide population pattern mean person. Quality I just."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
