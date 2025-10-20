@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Mann",
+    "age": 105,
+    "address": {
+        "street": "Mary Alley",
+        "city": "Lake Rachael",
+        "state": "Washington",
+        "zip": "20819"
+    },
+    "contact": {
+        "phone": "752.271.8033x30912",
+        "servicePhone": "800680427"
+    },
+    "birthday": "1920-26-07",
+    "ip": "156.4.164.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer society never lawyer wind clearly. Beautiful much behind seat mother now. Hand hear across ago well.",
+        "bio": "Old successful over cell situation firm.\nHis war true among. Dark right them official front take beautiful.\nMy lose left suggest. Special five away subject reveal mention house."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
