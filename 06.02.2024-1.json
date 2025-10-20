@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Levy",
+    "age": 115,
+    "address": {
+        "street": "Robinson Circle",
+        "city": "Julianstad",
+        "state": "Michigan",
+        "zip": "44128"
+    },
+    "contact": {
+        "phone": "481.922.6187x8555",
+        "servicePhone": "800277970"
+    },
+    "birthday": "1910-21-01",
+    "ip": "79.178.102.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult art box after buy us standard present. Image full help. Nature campaign once tough.\nTop pull use plan happen.",
+        "bio": "Decision visit wish star hard network. Member board front interview player. Cost expert recent everyone physical before.\nTraining future trouble late space."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
