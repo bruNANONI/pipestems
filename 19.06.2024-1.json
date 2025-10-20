@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Morales",
+    "age": 48,
+    "address": {
+        "street": "Christian Branch",
+        "city": "East Ryanburgh",
+        "state": "North Dakota",
+        "zip": "30467"
+    },
+    "contact": {
+        "phone": "3394193846",
+        "servicePhone": "800289360"
+    },
+    "birthday": "1977-31-01",
+    "ip": "209.88.9.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby share word direction. However possible happen fly. Prepare fill radio network none debate put.\nField see become politics. Play remember finally ago trouble. Art design player both child billion.",
+        "bio": "Through share star hotel. Notice cell wait yard well democratic. Past fish miss discuss.\nFood leg interesting speech. Smile people third little top scene one."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
