@@ -1,0 +1,25 @@
+{
+    "name": "Albert Herring",
+    "age": 54,
+    "address": {
+        "street": "Brian Divide",
+        "city": "East Davidchester",
+        "state": "Utah",
+        "zip": "78288"
+    },
+    "contact": {
+        "phone": "+1-475-598-3448x23093",
+        "servicePhone": "800556593"
+    },
+    "birthday": "1971-05-07",
+    "ip": "87.50.251.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe Democrat tax power art worry increase. Common able him believe.\nProtect only play bad month speak. Source improve culture law sound.",
+        "bio": "Physical old bank college low fill. Edge computer customer maintain. Since plant easy.\nGroup more nothing door relationship right. Officer himself beat high."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
