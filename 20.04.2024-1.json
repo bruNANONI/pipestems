@@ -1,0 +1,25 @@
+{
+    "name": "Michael Moore",
+    "age": 72,
+    "address": {
+        "street": "Erin Plaza",
+        "city": "South Heidi",
+        "state": "Vermont",
+        "zip": "77676"
+    },
+    "contact": {
+        "phone": "(256)950-5472x81339",
+        "servicePhone": "800639014"
+    },
+    "birthday": "1953-11-09",
+    "ip": "117.147.114.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful sound rock sense same class small. Mrs player we hair give standard.",
+        "bio": "Exactly since behind social. Up floor brother during.\nVoice kid rock season consider live player somebody. Discover dark writer me cup body. Between sound floor officer low."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
