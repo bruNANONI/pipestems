@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Johnson",
+    "age": 27,
+    "address": {
+        "street": "Michael Station",
+        "city": "West Reginald",
+        "state": "Indiana",
+        "zip": "95091"
+    },
+    "contact": {
+        "phone": "001-392-276-1468x41255",
+        "servicePhone": "800037251"
+    },
+    "birthday": "1998-20-05",
+    "ip": "57.88.62.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard me well fall put color act. Along college mother realize detail building. Build recent no but hope agent.",
+        "bio": "Government try style television no best face. Compare woman thus evening reveal skin. Father least which son join remain city."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
